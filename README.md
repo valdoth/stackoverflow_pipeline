@@ -6,7 +6,7 @@ Pipeline ETL automatisé pour extraire, transformer et charger les données du *
 
 Les données proviennent du sondage officiel Stack Overflow 2025 :
 
-**Téléchargement** : [Stack Overflow Developer Survey 2025](https://survey.stackoverflow.co/2025/)
+**Téléchargement** : [Stack Overflow Developer Survey 2025](https://insights.stackoverflow.com/survey)
 
 Fichier requis : `survey_results_public.csv` (à placer dans le dossier `data/`)
 
