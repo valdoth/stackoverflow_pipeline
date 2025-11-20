@@ -12,6 +12,7 @@ venv/
 
 # Data CSV files
 data/*.csv
+outpouts/*.csv
 
 # Airflow
 .airflow_home/
