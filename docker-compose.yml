@@ -6,7 +6,7 @@ x-airflow-common: &airflow-common
     - .env
   environment:
     AIRFLOW__CORE__EXECUTOR: LocalExecutor
-    AIRFLOW__CORE__FERNET_KEY: "fernet_key_change_me"
+    AIRFLOW__CORE__FERNET_KEY: "46BKJoQYlPPOexq0OhDZnIlNepKFf87WFwLbfzqDDho="
     AIRFLOW__CORE__DAGS_ARE_PAUSED_AT_CREATION: "true"
     AIRFLOW__CORE__LOAD_EXAMPLES: "false"
     AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: postgresql+psycopg2://airflow:airflow@postgres:5432/airflow
@@ -34,16 +34,7 @@ services:
 
   airflow-init:
     <<: *airflow-common
-    entrypoint: ["bash", "-c"]
-    command: >
-      airflow db init &&
-      airflow users create \
-        --username admin \
-        --firstname Admin \
-        --lastname User \
-        --role Admin \
-        --email admin@example.com \
-        --password admin || true
+    command: bash /opt/airflow/init-airflow.sh
 
   airflow-webserver:
     <<: *airflow-common
