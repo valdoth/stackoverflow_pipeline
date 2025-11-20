@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual envs
+.venv/
+venv/
+
+# Local dotenv
+.env
+
+# Data CSV files
+data/*.csv
+
+# Airflow
+.airflow_home/
+logs/
