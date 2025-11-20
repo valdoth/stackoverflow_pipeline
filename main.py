@@ -7,7 +7,7 @@ import pandas as pd
 import requests
 
 
-DATA_PATH = pathlib.Path("stack-overflow-developer-survey-2025") / "survey_results_public.csv"
+DATA_PATH = pathlib.Path("data") / "survey_results_public.csv"
 SUPABASE_TABLE = "most_popular_technologies"
 
 
@@ -191,8 +191,33 @@ def _push_to_supabase(df: pd.DataFrame, chart_name: str, year: int = 2025) -> No
 
 
 def main() -> None:
+    extract()
+    transform()
+    load()
+
+
+def extract() -> None:
+    """Étape d'extraction.
+
+    Ici on se contente de vérifier la présence du fichier source et de logguer
+    quelques informations. La lecture effective du CSV est réalisée dans
+    l'étape de transformation.
+    """
+
     if not DATA_PATH.exists():
         raise FileNotFoundError(f"Fichier de données introuvable: {DATA_PATH}")
+
+    print(f"Source disponible: {DATA_PATH}")
+
+
+def transform() -> None:
+    """Étape de transformation.
+
+    Charge le CSV brut, calcule les pourcentages par technologie et par segment
+    pour chaque famille (languages, databases, cloud, webframeworks, IDEs, LLMs)
+    et écrit les résultats dans des fichiers CSV dans le dossier outputs/.
+    Aucune écriture vers Supabase n'est effectuée ici.
+    """
 
     print(f"Chargement des données depuis {DATA_PATH}…")
     df = pd.read_csv(DATA_PATH)
@@ -203,7 +228,7 @@ def main() -> None:
 
     # Mapping des graphiques de la section 2.1 vers les colonnes du CSV
     # filename = nom du fichier CSV
-    # chart_name = valeur stockée dans la colonne chart_name de Supabase
+    # chart_name = identifiant logique du graphe
     charts = {
         "most_popular_languages": {
             "column": "LanguageHaveWorkedWith",
@@ -272,10 +297,40 @@ def main() -> None:
         result.to_csv(csv_path, index=False)
         print(f"  -> {csv_path} ({len(result)} lignes).")
 
-        # Envoi dans Supabase (facultatif si les variables d'environnement ne sont pas définies)
-        _push_to_supabase(result, chart_name=chart_name, year=2025)
+    print("\nÉtape de transformation terminée. Les fichiers CSV sont dans le dossier 'outputs/'.")
 
-    print("\nTerminé. Les fichiers CSV de la section 2.1 Most popular technologies sont dans le dossier 'outputs/'.")
+
+def load() -> None:
+    """Étape de chargement.
+
+    Lit les CSV générés par transform() et pousse les données vers Supabase.
+    """
+
+    output_dir = pathlib.Path("outputs")
+    if not output_dir.exists():
+        print("Dossier 'outputs/' introuvable, rien à charger.")
+        return
+
+    files = {
+        "most_popular_languages.csv": "languages",
+        "most_popular_databases.csv": "databases",
+        "most_popular_cloud.csv": "cloud",
+        "most_popular_webframeworks.csv": "webframeworks",
+        "most_popular_devenvs.csv": "devenvs",
+        "most_popular_llms.csv": "llms",
+    }
+
+    for filename, chart_name in files.items():
+        csv_path = output_dir / filename
+        if not csv_path.exists():
+            print(f"[LOAD] Fichier {csv_path} introuvable, ignoré.")
+            continue
+
+        print(f"[LOAD] Chargement de {csv_path} pour chart_name={chart_name}…")
+        df = pd.read_csv(csv_path)
+        _push_to_supabase(df, chart_name=chart_name, year=2025)
+
+    print("\nÉtape de chargement terminée vers Supabase.")
 
 
 if __name__ == "__main__":
