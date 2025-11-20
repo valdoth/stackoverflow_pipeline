@@ -1,0 +1,211 @@
+technology,segment,percentage,category
+JavaScript,All Respondents,0.42721332166195064,language
+HTML/CSS,All Respondents,0.4006473545996784,language
+SQL,All Respondents,0.3789874396922012,language
+Python,All Respondents,0.3743256722920017,language
+Bash/Shell (all shells),All Respondents,0.3152494758056308,language
+TypeScript,All Respondents,0.2819860350548623,language
+Java,All Respondents,0.19021639557844594,language
+C#,All Respondents,0.1800582211998453,language
+C++,All Respondents,0.15225047330171204,language
+PowerShell,All Respondents,0.14995012519593673,language
+C,All Respondents,0.1420719418602284,language
+PHP,All Respondents,0.1219388066689738,language
+Go,All Respondents,0.10612136880890825,language
+Rust,All Respondents,0.0960242656189565,language
+Kotlin,All Respondents,0.06958044093398205,language
+Lua,All Respondents,0.059157624737902814,language
+Assembly,All Respondents,0.0456812491093785,language
+Ruby,All Respondents,0.041650550658550986,language
+Dart,All Respondents,0.03831199234574435,language
+Swift,All Respondents,0.03497343403293773,language
+R,All Respondents,0.03194023166337561,language
+Groovy,All Respondents,0.031207377399588787,language
+Visual Basic (.Net),All Respondents,0.028662744539217883,language
+VBA,All Respondents,0.027135964822995337,language
+MATLAB,All Respondents,0.02505954440893268,language
+Perl,All Respondents,0.024733831402805204,language
+GDScript,All Respondents,0.021598843718828246,language
+Elixir,All Respondents,0.017242432261873258,language
+Scala,All Respondents,0.01714064694745842,language
+Delphi,All Respondents,0.016204222054841927,language
+Lisp,All Respondents,0.0152881542251084,language
+MicroPython,All Respondents,0.014677442338619383,language
+Zig,All Respondents,0.013802088634651792,language
+Erlang,All Respondents,0.00946603424057977,language
+Fortran,All Respondents,0.009140321234452293,language
+Ada,All Respondents,0.008773894102558882,language
+F#,All Respondents,0.008264967530484701,language
+OCaml,All Respondents,0.007471042078048979,language
+Gleam,All Respondents,0.007186043197687438,language
+Prolog,All Respondents,0.006860330191559962,language
+COBOL,All Respondents,0.006269975367953912,language
+Mojo,All Respondents,0.0029314170551472834,language
+JavaScript,Professional Developers,0.448320120800302,language
+HTML/CSS,Professional Developers,0.4110985277463194,language
+SQL,Professional Developers,0.4002516672958349,language
+Python,Professional Developers,0.36116773625267395,language
+Bash/Shell (all shells),Professional Developers,0.320749968541588,language
+TypeScript,Professional Developers,0.31420661884988044,language
+C#,Professional Developers,0.19456398640996603,language
+Java,Professional Developers,0.1943878193028816,language
+PowerShell,Professional Developers,0.15251038127595318,language
+C++,Professional Developers,0.14317352460047816,language
+C,Professional Developers,0.12716748458537813,language
+PHP,Professional Developers,0.12580848118786964,language
+Go,Professional Developers,0.11332578331445829,language
+Rust,Professional Developers,0.09455140304517427,language
+Kotlin,Professional Developers,0.07492135397005159,language
+Lua,Professional Developers,0.056398640996602495,language
+Ruby,Professional Developers,0.04524977979111614,language
+Dart,Professional Developers,0.03991443311941613,language
+Assembly,Professional Developers,0.03850509626274066,language
+Swift,Professional Developers,0.03752359380898452,language
+Groovy,Professional Developers,0.03470492009563357,language
+Visual Basic (.Net),Professional Developers,0.02808607021517554,language
+Perl,Professional Developers,0.02405939348181704,language
+VBA,Professional Developers,0.023128224487227886,language
+R,Professional Developers,0.022725556813892035,language
+GDScript,Professional Developers,0.019126714483452874,language
+Scala,Professional Developers,0.018598213162199572,language
+MATLAB,Professional Developers,0.01844721278469863,language
+Elixir,Professional Developers,0.01822071221844721,language
+Delphi,Professional Developers,0.01653454133635334,language
+Lisp,Professional Developers,0.013413866868000503,language
+Zig,Professional Developers,0.012583364791745313,language
+MicroPython,Professional Developers,0.012180697118409464,language
+Erlang,Professional Developers,0.009815024537561345,language
+F#,Professional Developers,0.008229520573801434,language
+Ada,Professional Developers,0.007499685415880206,language
+Fortran,Professional Developers,0.00682018371712596,language
+Gleam,Professional Developers,0.006669183339625016,language
+OCaml,Professional Developers,0.006266515666289166,language
+Prolog,Professional Developers,0.005889014722536806,language
+COBOL,Professional Developers,0.005763181074619353,language
+Mojo,Professional Developers,0.002466339499182081,language
+HTML/CSS,Learning to Code,0.29651162790697677,language
+Python,Learning to Code,0.284108527131783,language
+JavaScript,Learning to Code,0.2755813953488372,language
+SQL,Learning to Code,0.20930232558139536,language
+Java,Learning to Code,0.17868217054263566,language
+C,Learning to Code,0.17674418604651163,language
+C++,Learning to Code,0.17286821705426356,language
+Bash/Shell (all shells),Learning to Code,0.1686046511627907,language
+TypeScript,Learning to Code,0.11472868217054263,language
+C#,Learning to Code,0.08953488372093023,language
+PowerShell,Learning to Code,0.07713178294573643,language
+Assembly,Learning to Code,0.06899224806201551,language
+PHP,Learning to Code,0.0686046511627907,language
+Rust,Learning to Code,0.05852713178294574,language
+Go,Learning to Code,0.043798449612403104,language
+Lua,Learning to Code,0.04263565891472868,language
+MATLAB,Learning to Code,0.03798449612403101,language
+R,Learning to Code,0.03798449612403101,language
+Kotlin,Learning to Code,0.037209302325581395,language
+Dart,Learning to Code,0.031395348837209305,language
+GDScript,Learning to Code,0.027906976744186046,language
+Visual Basic (.Net),Learning to Code,0.02751937984496124,language
+Ada,Learning to Code,0.021705426356589147,language
+MicroPython,Learning to Code,0.01937984496124031,language
+Ruby,Learning to Code,0.018992248062015504,language
+VBA,Learning to Code,0.01744186046511628,language
+Swift,Learning to Code,0.017054263565891473,language
+Zig,Learning to Code,0.016666666666666666,language
+Lisp,Learning to Code,0.015116279069767442,language
+Prolog,Learning to Code,0.012790697674418604,language
+Elixir,Learning to Code,0.012015503875968992,language
+Delphi,Learning to Code,0.012015503875968992,language
+COBOL,Learning to Code,0.010852713178294573,language
+Groovy,Learning to Code,0.010852713178294573,language
+OCaml,Learning to Code,0.010852713178294573,language
+Scala,Learning to Code,0.010465116279069767,language
+Gleam,Learning to Code,0.010077519379844961,language
+Fortran,Learning to Code,0.010077519379844961,language
+Perl,Learning to Code,0.009302325581395349,language
+Erlang,Learning to Code,0.009302325581395349,language
+F#,Learning to Code,0.008914728682170543,language
+Mojo,Learning to Code,0.008527131782945736,language
+JavaScript,Professionals that Use AI,0.448320120800302,language
+HTML/CSS,Professionals that Use AI,0.4110985277463194,language
+SQL,Professionals that Use AI,0.4002516672958349,language
+Python,Professionals that Use AI,0.36116773625267395,language
+Bash/Shell (all shells),Professionals that Use AI,0.320749968541588,language
+TypeScript,Professionals that Use AI,0.31420661884988044,language
+C#,Professionals that Use AI,0.19456398640996603,language
+Java,Professionals that Use AI,0.1943878193028816,language
+PowerShell,Professionals that Use AI,0.15251038127595318,language
+C++,Professionals that Use AI,0.14317352460047816,language
+C,Professionals that Use AI,0.12716748458537813,language
+PHP,Professionals that Use AI,0.12580848118786964,language
+Go,Professionals that Use AI,0.11332578331445829,language
+Rust,Professionals that Use AI,0.09455140304517427,language
+Kotlin,Professionals that Use AI,0.07492135397005159,language
+Lua,Professionals that Use AI,0.056398640996602495,language
+Ruby,Professionals that Use AI,0.04524977979111614,language
+Dart,Professionals that Use AI,0.03991443311941613,language
+Assembly,Professionals that Use AI,0.03850509626274066,language
+Swift,Professionals that Use AI,0.03752359380898452,language
+Groovy,Professionals that Use AI,0.03470492009563357,language
+Visual Basic (.Net),Professionals that Use AI,0.02808607021517554,language
+Perl,Professionals that Use AI,0.02405939348181704,language
+VBA,Professionals that Use AI,0.023128224487227886,language
+R,Professionals that Use AI,0.022725556813892035,language
+GDScript,Professionals that Use AI,0.019126714483452874,language
+Scala,Professionals that Use AI,0.018598213162199572,language
+MATLAB,Professionals that Use AI,0.01844721278469863,language
+Elixir,Professionals that Use AI,0.01822071221844721,language
+Delphi,Professionals that Use AI,0.01653454133635334,language
+Lisp,Professionals that Use AI,0.013413866868000503,language
+Zig,Professionals that Use AI,0.012583364791745313,language
+MicroPython,Professionals that Use AI,0.012180697118409464,language
+Erlang,Professionals that Use AI,0.009815024537561345,language
+F#,Professionals that Use AI,0.008229520573801434,language
+Ada,Professionals that Use AI,0.007499685415880206,language
+Fortran,Professionals that Use AI,0.00682018371712596,language
+Gleam,Professionals that Use AI,0.006669183339625016,language
+OCaml,Professionals that Use AI,0.006266515666289166,language
+Prolog,Professionals that Use AI,0.005889014722536806,language
+COBOL,Professionals that Use AI,0.005763181074619353,language
+Mojo,Professionals that Use AI,0.002466339499182081,language
+HTML/CSS,Learners that Use AI,0.29651162790697677,language
+Python,Learners that Use AI,0.284108527131783,language
+JavaScript,Learners that Use AI,0.2755813953488372,language
+SQL,Learners that Use AI,0.20930232558139536,language
+Java,Learners that Use AI,0.17868217054263566,language
+C,Learners that Use AI,0.17674418604651163,language
+C++,Learners that Use AI,0.17286821705426356,language
+Bash/Shell (all shells),Learners that Use AI,0.1686046511627907,language
+TypeScript,Learners that Use AI,0.11472868217054263,language
+C#,Learners that Use AI,0.08953488372093023,language
+PowerShell,Learners that Use AI,0.07713178294573643,language
+Assembly,Learners that Use AI,0.06899224806201551,language
+PHP,Learners that Use AI,0.0686046511627907,language
+Rust,Learners that Use AI,0.05852713178294574,language
+Go,Learners that Use AI,0.043798449612403104,language
+Lua,Learners that Use AI,0.04263565891472868,language
+MATLAB,Learners that Use AI,0.03798449612403101,language
+R,Learners that Use AI,0.03798449612403101,language
+Kotlin,Learners that Use AI,0.037209302325581395,language
+Dart,Learners that Use AI,0.031395348837209305,language
+GDScript,Learners that Use AI,0.027906976744186046,language
+Visual Basic (.Net),Learners that Use AI,0.02751937984496124,language
+Ada,Learners that Use AI,0.021705426356589147,language
+MicroPython,Learners that Use AI,0.01937984496124031,language
+Ruby,Learners that Use AI,0.018992248062015504,language
+VBA,Learners that Use AI,0.01744186046511628,language
+Swift,Learners that Use AI,0.017054263565891473,language
+Zig,Learners that Use AI,0.016666666666666666,language
+Lisp,Learners that Use AI,0.015116279069767442,language
+Prolog,Learners that Use AI,0.012790697674418604,language
+Elixir,Learners that Use AI,0.012015503875968992,language
+Delphi,Learners that Use AI,0.012015503875968992,language
+COBOL,Learners that Use AI,0.010852713178294573,language
+Groovy,Learners that Use AI,0.010852713178294573,language
+OCaml,Learners that Use AI,0.010852713178294573,language
+Scala,Learners that Use AI,0.010465116279069767,language
+Gleam,Learners that Use AI,0.010077519379844961,language
+Fortran,Learners that Use AI,0.010077519379844961,language
+Perl,Learners that Use AI,0.009302325581395349,language
+Erlang,Learners that Use AI,0.009302325581395349,language
+F#,Learners that Use AI,0.008914728682170543,language
+Mojo,Learners that Use AI,0.008527131782945736,language

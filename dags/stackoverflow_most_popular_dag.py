@@ -3,9 +3,6 @@ from datetime import datetime, timedelta
 from airflow import DAG
 from airflow.operators.python import PythonOperator
 
-# On suppose que le répertoire racine du projet (celui qui contient main.py)
-# est dans le PYTHONPATH de l'environnement Airflow.
-# Si nécessaire, adaptez cet import (par ex. `from stackoverflow_pipeline.main import ...`).
 from main import extract, transform, load
 
 

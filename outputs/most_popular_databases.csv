@@ -1,0 +1,151 @@
+technology,segment,percentage,category
+PostgreSQL,All Respondents,0.29550312480915253,database
+MySQL,All Respondents,0.21513344054719785,database
+SQLite,All Respondents,0.19923457443560044,database
+Microsoft SQL Server,All Respondents,0.16012865663742035,database
+Redis,All Respondents,0.14881012967449056,database
+MongoDB,All Respondents,0.1275369989617898,database
+MariaDB,All Respondents,0.11923131730553915,database
+Elasticsearch,All Respondents,0.08841072410072674,database
+Oracle,All Respondents,0.056205850619872565,database
+Dynamodb,All Respondents,0.05186979622580054,database
+BigQuery,All Respondents,0.03470879221545915,database
+Supabase,All Respondents,0.03167558984589704,database
+Cloud Firestore,All Respondents,0.030393094884270097,database
+H2,All Respondents,0.02652525293650632,database
+Firebase Realtime Database,All Respondents,0.026423467622091485,database
+Microsoft Access,All Respondents,0.025303829163528285,database
+Cosmos DB,All Respondents,0.024204547767848056,database
+Snowflake,All Respondents,0.02194491378783869,database
+InfluxDB,All Respondents,0.019603851556297458,database
+Databricks SQL,All Respondents,0.01817885715448975,database
+DuckDB,All Respondents,0.0175274311422348,database
+Cassandra,All Respondents,0.015573153105469943,database
+Neo4J,All Respondents,0.014046373389247399,database
+Valkey,All Respondents,0.012865663742035299,database
+Clickhouse,All Respondents,0.012743521364737496,database
+IBM DB2,All Respondents,0.012499236610141889,database
+Amazon Redshift,All Respondents,0.012417808358610019,database
+Pocketbase,All Respondents,0.005333550475337418,database
+Cockroachdb,All Respondents,0.005333550475337418,database
+Datomic,All Respondents,0.0030128453066791522,database
+PostgreSQL,Professional Developers,0.32278847363785074,database
+MySQL,Professional Developers,0.2222725556813892,database
+SQLite,Professional Developers,0.2059141814521203,database
+Microsoft SQL Server,Professional Developers,0.1726689316723292,database
+Redis,Professional Developers,0.16937209009689191,database
+MongoDB,Professional Developers,0.13522083805209514,database
+MariaDB,Professional Developers,0.12286397382660123,database
+Elasticsearch,Professional Developers,0.0996099156914559,database
+Dynamodb,Professional Developers,0.06004781678620863,database
+Oracle,Professional Developers,0.05894048068453504,database
+BigQuery,Professional Developers,0.036919592298980744,database
+Supabase,Professional Developers,0.03379891783062791,database
+Cloud Firestore,Professional Developers,0.03181074619353215,database
+H2,Professional Developers,0.029596073990184976,database
+Cosmos DB,Professional Developers,0.02740656851642129,database
+Firebase Realtime Database,Professional Developers,0.026752233547250533,database
+Snowflake,Professional Developers,0.02378255945639864,database
+Microsoft Access,Professional Developers,0.02176922108971939,database
+InfluxDB,Professional Developers,0.0201333836667925,database
+Databricks SQL,Professional Developers,0.01849754624386561,database
+DuckDB,Professional Developers,0.01812004530011325,database
+Cassandra,Professional Developers,0.016660374984270795,database
+Neo4J,Professional Developers,0.014194035485088713,database
+Clickhouse,Professional Developers,0.013942368189253807,database
+Valkey,Professional Developers,0.013791367811752863,database
+Amazon Redshift,Professional Developers,0.013137032842582106,database
+IBM DB2,Professional Developers,0.012608531521328804,database
+Cockroachdb,Professional Developers,0.005436013590033975,database
+Pocketbase,Professional Developers,0.0048823455391971814,database
+Datomic,Professional Developers,0.00281867371335095,database
+MySQL,Learning to Code,0.16744186046511628,database
+SQLite,Learning to Code,0.1003875968992248,database
+PostgreSQL,Learning to Code,0.09689922480620156,database
+MongoDB,Learning to Code,0.08992248062015504,database
+Microsoft SQL Server,Learning to Code,0.06472868217054263,database
+MariaDB,Learning to Code,0.05503875968992248,database
+Oracle,Learning to Code,0.03953488372093023,database
+Microsoft Access,Learning to Code,0.03914728682170543,database
+Firebase Realtime Database,Learning to Code,0.03565891472868217,database
+Cloud Firestore,Learning to Code,0.030232558139534883,database
+Supabase,Learning to Code,0.027131782945736434,database
+Redis,Learning to Code,0.02635658914728682,database
+BigQuery,Learning to Code,0.02054263565891473,database
+H2,Learning to Code,0.015891472868217054,database
+Neo4J,Learning to Code,0.012790697674418604,database
+Databricks SQL,Learning to Code,0.012015503875968992,database
+DuckDB,Learning to Code,0.011627906976744186,database
+Elasticsearch,Learning to Code,0.01124031007751938,database
+Pocketbase,Learning to Code,0.010852713178294573,database
+Dynamodb,Learning to Code,0.010465116279069767,database
+IBM DB2,Learning to Code,0.010465116279069767,database
+Amazon Redshift,Learning to Code,0.009689922480620155,database
+Cassandra,Learning to Code,0.009302325581395349,database
+Cosmos DB,Learning to Code,0.00813953488372093,database
+Snowflake,Learning to Code,0.007364341085271318,database
+InfluxDB,Learning to Code,0.007364341085271318,database
+Cockroachdb,Learning to Code,0.0069767441860465115,database
+Clickhouse,Learning to Code,0.0069767441860465115,database
+Datomic,Learning to Code,0.006201550387596899,database
+Valkey,Learning to Code,0.005426356589147287,database
+PostgreSQL,Professionals that Use AI,0.32278847363785074,database
+MySQL,Professionals that Use AI,0.2222725556813892,database
+SQLite,Professionals that Use AI,0.2059141814521203,database
+Microsoft SQL Server,Professionals that Use AI,0.1726689316723292,database
+Redis,Professionals that Use AI,0.16937209009689191,database
+MongoDB,Professionals that Use AI,0.13522083805209514,database
+MariaDB,Professionals that Use AI,0.12286397382660123,database
+Elasticsearch,Professionals that Use AI,0.0996099156914559,database
+Dynamodb,Professionals that Use AI,0.06004781678620863,database
+Oracle,Professionals that Use AI,0.05894048068453504,database
+BigQuery,Professionals that Use AI,0.036919592298980744,database
+Supabase,Professionals that Use AI,0.03379891783062791,database
+Cloud Firestore,Professionals that Use AI,0.03181074619353215,database
+H2,Professionals that Use AI,0.029596073990184976,database
+Cosmos DB,Professionals that Use AI,0.02740656851642129,database
+Firebase Realtime Database,Professionals that Use AI,0.026752233547250533,database
+Snowflake,Professionals that Use AI,0.02378255945639864,database
+Microsoft Access,Professionals that Use AI,0.02176922108971939,database
+InfluxDB,Professionals that Use AI,0.0201333836667925,database
+Databricks SQL,Professionals that Use AI,0.01849754624386561,database
+DuckDB,Professionals that Use AI,0.01812004530011325,database
+Cassandra,Professionals that Use AI,0.016660374984270795,database
+Neo4J,Professionals that Use AI,0.014194035485088713,database
+Clickhouse,Professionals that Use AI,0.013942368189253807,database
+Valkey,Professionals that Use AI,0.013791367811752863,database
+Amazon Redshift,Professionals that Use AI,0.013137032842582106,database
+IBM DB2,Professionals that Use AI,0.012608531521328804,database
+Cockroachdb,Professionals that Use AI,0.005436013590033975,database
+Pocketbase,Professionals that Use AI,0.0048823455391971814,database
+Datomic,Professionals that Use AI,0.00281867371335095,database
+MySQL,Learners that Use AI,0.16744186046511628,database
+SQLite,Learners that Use AI,0.1003875968992248,database
+PostgreSQL,Learners that Use AI,0.09689922480620156,database
+MongoDB,Learners that Use AI,0.08992248062015504,database
+Microsoft SQL Server,Learners that Use AI,0.06472868217054263,database
+MariaDB,Learners that Use AI,0.05503875968992248,database
+Oracle,Learners that Use AI,0.03953488372093023,database
+Microsoft Access,Learners that Use AI,0.03914728682170543,database
+Firebase Realtime Database,Learners that Use AI,0.03565891472868217,database
+Cloud Firestore,Learners that Use AI,0.030232558139534883,database
+Supabase,Learners that Use AI,0.027131782945736434,database
+Redis,Learners that Use AI,0.02635658914728682,database
+BigQuery,Learners that Use AI,0.02054263565891473,database
+H2,Learners that Use AI,0.015891472868217054,database
+Neo4J,Learners that Use AI,0.012790697674418604,database
+Databricks SQL,Learners that Use AI,0.012015503875968992,database
+DuckDB,Learners that Use AI,0.011627906976744186,database
+Elasticsearch,Learners that Use AI,0.01124031007751938,database
+Pocketbase,Learners that Use AI,0.010852713178294573,database
+Dynamodb,Learners that Use AI,0.010465116279069767,database
+IBM DB2,Learners that Use AI,0.010465116279069767,database
+Amazon Redshift,Learners that Use AI,0.009689922480620155,database
+Cassandra,Learners that Use AI,0.009302325581395349,database
+Cosmos DB,Learners that Use AI,0.00813953488372093,database
+Snowflake,Learners that Use AI,0.007364341085271318,database
+InfluxDB,Learners that Use AI,0.007364341085271318,database
+Cockroachdb,Learners that Use AI,0.0069767441860465115,database
+Clickhouse,Learners that Use AI,0.0069767441860465115,database
+Datomic,Learners that Use AI,0.006201550387596899,database
+Valkey,Learners that Use AI,0.005426356589147287,database
