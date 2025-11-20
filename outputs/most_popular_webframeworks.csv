@@ -1,0 +1,141 @@
+technology,segment,percentage,category
+Node.js,All Respondents,0.2347983632921442,webframework
+React,All Respondents,0.21539808236467642,webframework
+jQuery,All Respondents,0.11271705718298963,webframework
+Next.js,All Respondents,0.10023817763573072,webframework
+Express,All Respondents,0.09580033792724385,webframework
+ASP.NET Core,All Respondents,0.0948435559717444,webframework
+Angular,All Respondents,0.08784072634000366,webframework
+Vue.js,All Respondents,0.08470573865602671,webframework
+FastAPI,All Respondents,0.07127007715326833,webframework
+Spring Boot,All Respondents,0.07074079351831118,webframework
+Flask,All Respondents,0.06925472792785457,webframework
+ASP.NET,All Respondents,0.06831830303523807,webframework
+WordPress,All Respondents,0.06561081367180344,webframework
+Django,All Respondents,0.060602976202593486,webframework
+Laravel,All Respondents,0.04289233149441199,webframework
+AngularJS,All Respondents,0.03495307697005476,webframework
+Svelte,All Respondents,0.03491236284428883,webframework
+Blazor,All Respondents,0.033507725505364086,webframework
+NestJS,All Respondents,0.03248987236121573,webframework
+Ruby on Rails,All Respondents,0.02839810272173931,webframework
+Astro,All Respondents,0.021497058404413412,webframework
+Deno,All Respondents,0.01950206624188262,webframework
+Symfony,All Respondents,0.019318852675935916,webframework
+Nuxt.js,All Respondents,0.019298495613052948,webframework
+Fastify,All Respondents,0.014087087515013334,webframework
+Axum,All Respondents,0.013618875068705088,webframework
+Phoenix,All Respondents,0.011562811717525396,webframework
+Drupal,All Respondents,0.010707815076440771,webframework
+Node.js,Professional Developers,0.2501321253303133,webframework
+React,Professional Developers,0.23696992575814774,webframework
+jQuery,Professional Developers,0.12314080785201963,webframework
+Next.js,Professional Developers,0.10919843966276582,webframework
+ASP.NET Core,Professional Developers,0.1081666037498427,webframework
+Express,Professional Developers,0.1023027557568894,webframework
+Angular,Professional Developers,0.10059141814521202,webframework
+Vue.js,Professional Developers,0.09306656599974833,webframework
+Spring Boot,Professional Developers,0.07965269913174783,webframework
+FastAPI,Professional Developers,0.07685919214798037,webframework
+ASP.NET,Professional Developers,0.07663269158172896,webframework
+Flask,Professional Developers,0.0679250031458412,webframework
+WordPress,Professional Developers,0.06515666289165722,webframework
+Django,Professional Developers,0.06034981754121052,webframework
+Laravel,Professional Developers,0.04716245123946143,webframework
+AngularJS,Professional Developers,0.03898326412482698,webframework
+Blazor,Professional Developers,0.038404429344406694,webframework
+NestJS,Professional Developers,0.037473260349817544,webframework
+Svelte,Professional Developers,0.03535925506480433,webframework
+Ruby on Rails,Professional Developers,0.03176041273436517,webframework
+Astro,Professional Developers,0.02209638857430477,webframework
+Symfony,Professional Developers,0.021945388196803826,webframework
+Nuxt.js,Professional Developers,0.021089719390965146,webframework
+Deno,Professional Developers,0.019957216559708064,webframework
+Fastify,Professional Developers,0.01567887253051466,webframework
+Axum,Professional Developers,0.013791367811752863,webframework
+Phoenix,Professional Developers,0.01286019881716371,webframework
+Drupal,Professional Developers,0.011048194287152384,webframework
+Node.js,Learning to Code,0.15232558139534882,webframework
+React,Learning to Code,0.1372093023255814,webframework
+Express,Learning to Code,0.08139534883720931,webframework
+Next.js,Learning to Code,0.06472868217054263,webframework
+Django,Learning to Code,0.05542635658914729,webframework
+Flask,Learning to Code,0.053875968992248065,webframework
+WordPress,Learning to Code,0.04844961240310078,webframework
+FastAPI,Learning to Code,0.04263565891472868,webframework
+jQuery,Learning to Code,0.04186046511627907,webframework
+Spring Boot,Learning to Code,0.03798449612403101,webframework
+Vue.js,Learning to Code,0.034496124031007755,webframework
+ASP.NET Core,Learning to Code,0.031395348837209305,webframework
+ASP.NET,Learning to Code,0.030232558139534883,webframework
+Angular,Learning to Code,0.029069767441860465,webframework
+Svelte,Learning to Code,0.02131782945736434,webframework
+AngularJS,Learning to Code,0.02054263565891473,webframework
+Laravel,Learning to Code,0.017829457364341085,webframework
+NestJS,Learning to Code,0.015891472868217054,webframework
+Astro,Learning to Code,0.015116279069767442,webframework
+Ruby on Rails,Learning to Code,0.012015503875968992,webframework
+Blazor,Learning to Code,0.010465116279069767,webframework
+Nuxt.js,Learning to Code,0.010465116279069767,webframework
+Deno,Learning to Code,0.009302325581395349,webframework
+Axum,Learning to Code,0.008527131782945736,webframework
+Phoenix,Learning to Code,0.007751937984496124,webframework
+Drupal,Learning to Code,0.0069767441860465115,webframework
+Symfony,Learning to Code,0.0069767441860465115,webframework
+Fastify,Learning to Code,0.006589147286821705,webframework
+Node.js,Professionals that Use AI,0.2501321253303133,webframework
+React,Professionals that Use AI,0.23696992575814774,webframework
+jQuery,Professionals that Use AI,0.12314080785201963,webframework
+Next.js,Professionals that Use AI,0.10919843966276582,webframework
+ASP.NET Core,Professionals that Use AI,0.1081666037498427,webframework
+Express,Professionals that Use AI,0.1023027557568894,webframework
+Angular,Professionals that Use AI,0.10059141814521202,webframework
+Vue.js,Professionals that Use AI,0.09306656599974833,webframework
+Spring Boot,Professionals that Use AI,0.07965269913174783,webframework
+FastAPI,Professionals that Use AI,0.07685919214798037,webframework
+ASP.NET,Professionals that Use AI,0.07663269158172896,webframework
+Flask,Professionals that Use AI,0.0679250031458412,webframework
+WordPress,Professionals that Use AI,0.06515666289165722,webframework
+Django,Professionals that Use AI,0.06034981754121052,webframework
+Laravel,Professionals that Use AI,0.04716245123946143,webframework
+AngularJS,Professionals that Use AI,0.03898326412482698,webframework
+Blazor,Professionals that Use AI,0.038404429344406694,webframework
+NestJS,Professionals that Use AI,0.037473260349817544,webframework
+Svelte,Professionals that Use AI,0.03535925506480433,webframework
+Ruby on Rails,Professionals that Use AI,0.03176041273436517,webframework
+Astro,Professionals that Use AI,0.02209638857430477,webframework
+Symfony,Professionals that Use AI,0.021945388196803826,webframework
+Nuxt.js,Professionals that Use AI,0.021089719390965146,webframework
+Deno,Professionals that Use AI,0.019957216559708064,webframework
+Fastify,Professionals that Use AI,0.01567887253051466,webframework
+Axum,Professionals that Use AI,0.013791367811752863,webframework
+Phoenix,Professionals that Use AI,0.01286019881716371,webframework
+Drupal,Professionals that Use AI,0.011048194287152384,webframework
+Node.js,Learners that Use AI,0.15232558139534882,webframework
+React,Learners that Use AI,0.1372093023255814,webframework
+Express,Learners that Use AI,0.08139534883720931,webframework
+Next.js,Learners that Use AI,0.06472868217054263,webframework
+Django,Learners that Use AI,0.05542635658914729,webframework
+Flask,Learners that Use AI,0.053875968992248065,webframework
+WordPress,Learners that Use AI,0.04844961240310078,webframework
+FastAPI,Learners that Use AI,0.04263565891472868,webframework
+jQuery,Learners that Use AI,0.04186046511627907,webframework
+Spring Boot,Learners that Use AI,0.03798449612403101,webframework
+Vue.js,Learners that Use AI,0.034496124031007755,webframework
+ASP.NET Core,Learners that Use AI,0.031395348837209305,webframework
+ASP.NET,Learners that Use AI,0.030232558139534883,webframework
+Angular,Learners that Use AI,0.029069767441860465,webframework
+Svelte,Learners that Use AI,0.02131782945736434,webframework
+AngularJS,Learners that Use AI,0.02054263565891473,webframework
+Laravel,Learners that Use AI,0.017829457364341085,webframework
+NestJS,Learners that Use AI,0.015891472868217054,webframework
+Astro,Learners that Use AI,0.015116279069767442,webframework
+Ruby on Rails,Learners that Use AI,0.012015503875968992,webframework
+Blazor,Learners that Use AI,0.010465116279069767,webframework
+Nuxt.js,Learners that Use AI,0.010465116279069767,webframework
+Deno,Learners that Use AI,0.009302325581395349,webframework
+Axum,Learners that Use AI,0.008527131782945736,webframework
+Phoenix,Learners that Use AI,0.007751937984496124,webframework
+Drupal,Learners that Use AI,0.0069767441860465115,webframework
+Symfony,Learners that Use AI,0.0069767441860465115,webframework
+Fastify,Learners that Use AI,0.006589147286821705,webframework

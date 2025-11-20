@@ -1,0 +1,86 @@
+technology,segment,percentage,category
+openAI GPT (chatbot models),All Respondents,0.2729474991348248,llm
+Anthropic: Claude Sonnet,All Respondents,0.14361907863933393,llm
+Gemini (Flash general purpose models),All Respondents,0.1183966777273375,llm
+openAI Reasoning models,All Respondents,0.1161574008102111,llm
+openAI Image generating models,All Respondents,0.08932679193046027,llm
+Gemini (Pro Reasoning models),All Respondents,0.085764305925941,llm
+DeepSeek (R- Reasoning models),All Respondents,0.07827290678500906,llm
+Meta Llama (all models),All Respondents,0.0597886936872748,llm
+DeepSeek (V- General purpose models),All Respondents,0.0481037395924516,llm
+X Grok models,All Respondents,0.03737556745312786,llm
+Mistral AI models,All Respondents,0.03481057752987399,llm
+Perplexity Sonar models,All Respondents,0.025405614477943123,llm
+Alibaba Cloud Qwen models,All Respondents,0.0175885023308837,llm
+Microsoft Phi-4 models,All Respondents,0.016916719255745782,llm
+Amazon Titan models,All Respondents,0.005740691732996763,llm
+Cohere: Command A,All Respondents,0.002829631740732447,llm
+Reka (Flash 3 or other Reka models),All Respondents,0.001160352584329133,llm
+openAI GPT (chatbot models),Professional Developers,0.2842833773751101,llm
+Anthropic: Claude Sonnet,Professional Developers,0.1559582232288914,llm
+Gemini (Flash general purpose models),Professional Developers,0.1202466339499182,llm
+openAI Reasoning models,Professional Developers,0.11934063168491255,llm
+openAI Image generating models,Professional Developers,0.09190889643890776,llm
+Gemini (Pro Reasoning models),Professional Developers,0.08888888888888889,llm
+DeepSeek (R- Reasoning models),Professional Developers,0.07713602617339876,llm
+Meta Llama (all models),Professional Developers,0.061834654586636464,llm
+DeepSeek (V- General purpose models),Professional Developers,0.04620611551528879,llm
+X Grok models,Professional Developers,0.036516924625644896,llm
+Mistral AI models,Professional Developers,0.03551025544230527,llm
+Perplexity Sonar models,Professional Developers,0.024436894425569396,llm
+Alibaba Cloud Qwen models,Professional Developers,0.017591543978859946,llm
+Microsoft Phi-4 models,Professional Developers,0.017289543223858058,llm
+Amazon Titan models,Professional Developers,0.0055618472379514285,llm
+Cohere: Command A,Professional Developers,0.002617339876683025,llm
+Reka (Flash 3 or other Reka models),Professional Developers,0.0010570026425066063,llm
+openAI GPT (chatbot models),Learning to Code,0.18294573643410852,llm
+Gemini (Flash general purpose models),Learning to Code,0.09844961240310078,llm
+openAI Reasoning models,Learning to Code,0.09263565891472868,llm
+DeepSeek (R- Reasoning models),Learning to Code,0.08682170542635659,llm
+openAI Image generating models,Learning to Code,0.0686046511627907,llm
+DeepSeek (V- General purpose models),Learning to Code,0.06279069767441861,llm
+Anthropic: Claude Sonnet,Learning to Code,0.060852713178294576,llm
+Gemini (Pro Reasoning models),Learning to Code,0.060077519379844964,llm
+X Grok models,Learning to Code,0.04806201550387597,llm
+Meta Llama (all models),Learning to Code,0.03682170542635659,llm
+Perplexity Sonar models,Learning to Code,0.02945736434108527,llm
+Mistral AI models,Learning to Code,0.02131782945736434,llm
+Alibaba Cloud Qwen models,Learning to Code,0.014728682170542635,llm
+Microsoft Phi-4 models,Learning to Code,0.010077519379844961,llm
+Amazon Titan models,Learning to Code,0.007364341085271318,llm
+Cohere: Command A,Learning to Code,0.005426356589147287,llm
+Reka (Flash 3 or other Reka models),Learning to Code,0.003875968992248062,llm
+openAI GPT (chatbot models),Professionals that Use AI,0.2842833773751101,llm
+Anthropic: Claude Sonnet,Professionals that Use AI,0.1559582232288914,llm
+Gemini (Flash general purpose models),Professionals that Use AI,0.1202466339499182,llm
+openAI Reasoning models,Professionals that Use AI,0.11934063168491255,llm
+openAI Image generating models,Professionals that Use AI,0.09190889643890776,llm
+Gemini (Pro Reasoning models),Professionals that Use AI,0.08888888888888889,llm
+DeepSeek (R- Reasoning models),Professionals that Use AI,0.07713602617339876,llm
+Meta Llama (all models),Professionals that Use AI,0.061834654586636464,llm
+DeepSeek (V- General purpose models),Professionals that Use AI,0.04620611551528879,llm
+X Grok models,Professionals that Use AI,0.036516924625644896,llm
+Mistral AI models,Professionals that Use AI,0.03551025544230527,llm
+Perplexity Sonar models,Professionals that Use AI,0.024436894425569396,llm
+Alibaba Cloud Qwen models,Professionals that Use AI,0.017591543978859946,llm
+Microsoft Phi-4 models,Professionals that Use AI,0.017289543223858058,llm
+Amazon Titan models,Professionals that Use AI,0.0055618472379514285,llm
+Cohere: Command A,Professionals that Use AI,0.002617339876683025,llm
+Reka (Flash 3 or other Reka models),Professionals that Use AI,0.0010570026425066063,llm
+openAI GPT (chatbot models),Learners that Use AI,0.18294573643410852,llm
+Gemini (Flash general purpose models),Learners that Use AI,0.09844961240310078,llm
+openAI Reasoning models,Learners that Use AI,0.09263565891472868,llm
+DeepSeek (R- Reasoning models),Learners that Use AI,0.08682170542635659,llm
+openAI Image generating models,Learners that Use AI,0.0686046511627907,llm
+DeepSeek (V- General purpose models),Learners that Use AI,0.06279069767441861,llm
+Anthropic: Claude Sonnet,Learners that Use AI,0.060852713178294576,llm
+Gemini (Pro Reasoning models),Learners that Use AI,0.060077519379844964,llm
+X Grok models,Learners that Use AI,0.04806201550387597,llm
+Meta Llama (all models),Learners that Use AI,0.03682170542635659,llm
+Perplexity Sonar models,Learners that Use AI,0.02945736434108527,llm
+Mistral AI models,Learners that Use AI,0.02131782945736434,llm
+Alibaba Cloud Qwen models,Learners that Use AI,0.014728682170542635,llm
+Microsoft Phi-4 models,Learners that Use AI,0.010077519379844961,llm
+Amazon Titan models,Learners that Use AI,0.007364341085271318,llm
+Cohere: Command A,Learners that Use AI,0.005426356589147287,llm
+Reka (Flash 3 or other Reka models),Learners that Use AI,0.003875968992248062,llm

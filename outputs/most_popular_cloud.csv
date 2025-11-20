@@ -1,0 +1,211 @@
+technology,segment,percentage,category
+Docker,All Respondents,0.3541314659120982,cloud
+npm,All Respondents,0.282800317570181,cloud
+Amazon Web Services (AWS),All Respondents,0.21588665187386763,cloud
+Pip,All Respondents,0.20387598477291696,cloud
+Kubernetes,All Respondents,0.14221444130040917,cloud
+Microsoft Azure,All Respondents,0.131140199092075,cloud
+Homebrew,All Respondents,0.12788306903080024,cloud
+Vite,All Respondents,0.12639700344034363,cloud
+Google Cloud,All Respondents,0.12240701911528205,cloud
+Make,All Respondents,0.11550597479795616,cloud
+Yarn,All Respondents,0.10532744335647252,cloud
+Cloudflare,All Respondents,0.10011603525843292,cloud
+NuGet,All Respondents,0.09429391527390428,cloud
+APT,All Respondents,0.09185106772794821,cloud
+Webpack,All Respondents,0.09156606884758667,cloud
+Terraform,All Respondents,0.08843108116360972,cloud
+Maven (build tool),All Respondents,0.08177432160087943,cloud
+Gradle,All Respondents,0.07157543309651283,cloud
+Cargo,All Respondents,0.07157543309651283,cloud
+pnpm,All Respondents,0.0669340227591963,cloud
+Firebase,All Respondents,0.06506117297396331,cloud
+Prometheus,All Respondents,0.058648698165828635,cloud
+Ansible,All Respondents,0.058424770474116,cloud
+Podman,All Respondents,0.05547299635608574,cloud
+Chocolatey,All Respondents,0.055025140972660466,cloud
+MSBuild,All Respondents,0.05494371272112859,cloud
+Composer,All Respondents,0.05494371272112859,cloud
+Digital Ocean,All Respondents,0.05329479062760825,cloud
+Vercel,All Respondents,0.05290800643283187,cloud
+Poetry,All Respondents,0.04505018016000652,cloud
+Datadog,All Respondents,0.044154469393155954,cloud
+Pacman,All Respondents,0.04323840156342243,cloud
+Netlify,All Respondents,0.029151314048409097,cloud
+Bun,All Respondents,0.027359892514707978,cloud
+Supabase,All Respondents,0.0268509659426338,cloud
+Heroku,All Respondents,0.026789894753984893,cloud
+Ninja,All Respondents,0.0258534698613684,cloud
+Splunk,All Respondents,0.022433483297029905,cloud
+New Relic,All Respondents,0.01901349673269141,cloud
+Railway,All Respondents,0.007308185574985241,cloud
+IBM Cloud,All Respondents,0.0059849764875923705,cloud
+Yandex Cloud,All Respondents,0.0033589153756895954,cloud
+Docker,Professional Developers,0.3880709701774254,cloud
+npm,Professional Developers,0.3106329432490248,cloud
+Amazon Web Services (AWS),Professional Developers,0.24270794010318358,cloud
+Pip,Professional Developers,0.20923618975714106,cloud
+Kubernetes,Professional Developers,0.15983389958474897,cloud
+Microsoft Azure,Professional Developers,0.14465836164590412,cloud
+Homebrew,Professional Developers,0.14189002139172013,cloud
+Vite,Professional Developers,0.14050585126462817,cloud
+Google Cloud,Professional Developers,0.12943249024789227,cloud
+Yarn,Professional Developers,0.12032213413866868,cloud
+Make,Professional Developers,0.11923996476657858,cloud
+NuGet,Professional Developers,0.10708443437775261,cloud
+Webpack,Professional Developers,0.10544859695482572,cloud
+Cloudflare,Professional Developers,0.10492009563357242,cloud
+Terraform,Professional Developers,0.09953441550270542,cloud
+APT,Professional Developers,0.0923367308418271,cloud
+Maven (build tool),Professional Developers,0.08997105826097898,cloud
+Gradle,Professional Developers,0.0775638605763181,cloud
+pnpm,Professional Developers,0.07399018497546243,cloud
+Cargo,Professional Developers,0.07215301371586762,cloud
+Firebase,Professional Developers,0.07021517553793885,cloud
+Prometheus,Professional Developers,0.06475399521832138,cloud
+MSBuild,Professional Developers,0.06291682395872657,cloud
+Ansible,Professional Developers,0.060928652321630805,cloud
+Composer,Professional Developers,0.06027431735246005,cloud
+Digital Ocean,Professional Developers,0.0587894803070341,cloud
+Podman,Professional Developers,0.05800931168994589,cloud
+Chocolatey,Professional Developers,0.057757644394110984,cloud
+Vercel,Professional Developers,0.056146973700767586,cloud
+Datadog,Professional Developers,0.05146596199823833,cloud
+Poetry,Professional Developers,0.04824462061155153,cloud
+Pacman,Professional Developers,0.03976343274191519,cloud
+Netlify,Professional Developers,0.030250408959355733,cloud
+Heroku,Professional Developers,0.0297974078268529,cloud
+Bun,Professional Developers,0.029193406316849125,cloud
+Supabase,Professional Developers,0.028765571913929786,cloud
+Ninja,Professional Developers,0.025795897823077892,cloud
+Splunk,Professional Developers,0.024738895180571284,cloud
+New Relic,Professional Developers,0.021844721278469863,cloud
+Railway,Professional Developers,0.007449351956713225,cloud
+IBM Cloud,Professional Developers,0.005285013212533031,cloud
+Yandex Cloud,Professional Developers,0.0029193406316849126,cloud
+npm,Learning to Code,0.12248062015503876,cloud
+Docker,Learning to Code,0.10697674418604651,cloud
+Pip,Learning to Code,0.09573643410852713,cloud
+Vite,Learning to Code,0.0686046511627907,cloud
+Google Cloud,Learning to Code,0.06782945736434108,cloud
+Amazon Web Services (AWS),Learning to Code,0.05852713178294574,cloud
+Make,Learning to Code,0.05232558139534884,cloud
+APT,Learning to Code,0.05193798449612403,cloud
+Firebase,Learning to Code,0.050775193798449615,cloud
+Cloudflare,Learning to Code,0.050387596899224806,cloud
+Vercel,Learning to Code,0.04689922480620155,cloud
+Pacman,Learning to Code,0.04534883720930233,cloud
+Cargo,Learning to Code,0.044186046511627906,cloud
+Maven (build tool),Learning to Code,0.03875968992248062,cloud
+Microsoft Azure,Learning to Code,0.03565891472868217,cloud
+pnpm,Learning to Code,0.03488372093023256,cloud
+Gradle,Learning to Code,0.034108527131782945,cloud
+Yarn,Learning to Code,0.03178294573643411,cloud
+Chocolatey,Learning to Code,0.031007751937984496,cloud
+Netlify,Learning to Code,0.030232558139534883,cloud
+Webpack,Learning to Code,0.02945736434108527,cloud
+Kubernetes,Learning to Code,0.02635658914728682,cloud
+Homebrew,Learning to Code,0.025968992248062015,cloud
+NuGet,Learning to Code,0.023643410852713178,cloud
+Supabase,Learning to Code,0.023255813953488372,cloud
+Composer,Learning to Code,0.020155038759689922,cloud
+Bun,Learning to Code,0.020155038759689922,cloud
+Digital Ocean,Learning to Code,0.01821705426356589,cloud
+Poetry,Learning to Code,0.017829457364341085,cloud
+Ansible,Learning to Code,0.015116279069767442,cloud
+Podman,Learning to Code,0.015116279069767442,cloud
+Terraform,Learning to Code,0.013953488372093023,cloud
+Ninja,Learning to Code,0.013565891472868217,cloud
+Heroku,Learning to Code,0.01317829457364341,cloud
+IBM Cloud,Learning to Code,0.012015503875968992,cloud
+MSBuild,Learning to Code,0.010852713178294573,cloud
+Yandex Cloud,Learning to Code,0.010852713178294573,cloud
+Railway,Learning to Code,0.010465116279069767,cloud
+Datadog,Learning to Code,0.00813953488372093,cloud
+Prometheus,Learning to Code,0.00813953488372093,cloud
+Splunk,Learning to Code,0.006589147286821705,cloud
+New Relic,Learning to Code,0.0050387596899224806,cloud
+Docker,Professionals that Use AI,0.3880709701774254,cloud
+npm,Professionals that Use AI,0.3106329432490248,cloud
+Amazon Web Services (AWS),Professionals that Use AI,0.24270794010318358,cloud
+Pip,Professionals that Use AI,0.20923618975714106,cloud
+Kubernetes,Professionals that Use AI,0.15983389958474897,cloud
+Microsoft Azure,Professionals that Use AI,0.14465836164590412,cloud
+Homebrew,Professionals that Use AI,0.14189002139172013,cloud
+Vite,Professionals that Use AI,0.14050585126462817,cloud
+Google Cloud,Professionals that Use AI,0.12943249024789227,cloud
+Yarn,Professionals that Use AI,0.12032213413866868,cloud
+Make,Professionals that Use AI,0.11923996476657858,cloud
+NuGet,Professionals that Use AI,0.10708443437775261,cloud
+Webpack,Professionals that Use AI,0.10544859695482572,cloud
+Cloudflare,Professionals that Use AI,0.10492009563357242,cloud
+Terraform,Professionals that Use AI,0.09953441550270542,cloud
+APT,Professionals that Use AI,0.0923367308418271,cloud
+Maven (build tool),Professionals that Use AI,0.08997105826097898,cloud
+Gradle,Professionals that Use AI,0.0775638605763181,cloud
+pnpm,Professionals that Use AI,0.07399018497546243,cloud
+Cargo,Professionals that Use AI,0.07215301371586762,cloud
+Firebase,Professionals that Use AI,0.07021517553793885,cloud
+Prometheus,Professionals that Use AI,0.06475399521832138,cloud
+MSBuild,Professionals that Use AI,0.06291682395872657,cloud
+Ansible,Professionals that Use AI,0.060928652321630805,cloud
+Composer,Professionals that Use AI,0.06027431735246005,cloud
+Digital Ocean,Professionals that Use AI,0.0587894803070341,cloud
+Podman,Professionals that Use AI,0.05800931168994589,cloud
+Chocolatey,Professionals that Use AI,0.057757644394110984,cloud
+Vercel,Professionals that Use AI,0.056146973700767586,cloud
+Datadog,Professionals that Use AI,0.05146596199823833,cloud
+Poetry,Professionals that Use AI,0.04824462061155153,cloud
+Pacman,Professionals that Use AI,0.03976343274191519,cloud
+Netlify,Professionals that Use AI,0.030250408959355733,cloud
+Heroku,Professionals that Use AI,0.0297974078268529,cloud
+Bun,Professionals that Use AI,0.029193406316849125,cloud
+Supabase,Professionals that Use AI,0.028765571913929786,cloud
+Ninja,Professionals that Use AI,0.025795897823077892,cloud
+Splunk,Professionals that Use AI,0.024738895180571284,cloud
+New Relic,Professionals that Use AI,0.021844721278469863,cloud
+Railway,Professionals that Use AI,0.007449351956713225,cloud
+IBM Cloud,Professionals that Use AI,0.005285013212533031,cloud
+Yandex Cloud,Professionals that Use AI,0.0029193406316849126,cloud
+npm,Learners that Use AI,0.12248062015503876,cloud
+Docker,Learners that Use AI,0.10697674418604651,cloud
+Pip,Learners that Use AI,0.09573643410852713,cloud
+Vite,Learners that Use AI,0.0686046511627907,cloud
+Google Cloud,Learners that Use AI,0.06782945736434108,cloud
+Amazon Web Services (AWS),Learners that Use AI,0.05852713178294574,cloud
+Make,Learners that Use AI,0.05232558139534884,cloud
+APT,Learners that Use AI,0.05193798449612403,cloud
+Firebase,Learners that Use AI,0.050775193798449615,cloud
+Cloudflare,Learners that Use AI,0.050387596899224806,cloud
+Vercel,Learners that Use AI,0.04689922480620155,cloud
+Pacman,Learners that Use AI,0.04534883720930233,cloud
+Cargo,Learners that Use AI,0.044186046511627906,cloud
+Maven (build tool),Learners that Use AI,0.03875968992248062,cloud
+Microsoft Azure,Learners that Use AI,0.03565891472868217,cloud
+pnpm,Learners that Use AI,0.03488372093023256,cloud
+Gradle,Learners that Use AI,0.034108527131782945,cloud
+Yarn,Learners that Use AI,0.03178294573643411,cloud
+Chocolatey,Learners that Use AI,0.031007751937984496,cloud
+Netlify,Learners that Use AI,0.030232558139534883,cloud
+Webpack,Learners that Use AI,0.02945736434108527,cloud
+Kubernetes,Learners that Use AI,0.02635658914728682,cloud
+Homebrew,Learners that Use AI,0.025968992248062015,cloud
+NuGet,Learners that Use AI,0.023643410852713178,cloud
+Supabase,Learners that Use AI,0.023255813953488372,cloud
+Composer,Learners that Use AI,0.020155038759689922,cloud
+Bun,Learners that Use AI,0.020155038759689922,cloud
+Digital Ocean,Learners that Use AI,0.01821705426356589,cloud
+Poetry,Learners that Use AI,0.017829457364341085,cloud
+Ansible,Learners that Use AI,0.015116279069767442,cloud
+Podman,Learners that Use AI,0.015116279069767442,cloud
+Terraform,Learners that Use AI,0.013953488372093023,cloud
+Ninja,Learners that Use AI,0.013565891472868217,cloud
+Heroku,Learners that Use AI,0.01317829457364341,cloud
+IBM Cloud,Learners that Use AI,0.012015503875968992,cloud
+MSBuild,Learners that Use AI,0.010852713178294573,cloud
+Yandex Cloud,Learners that Use AI,0.010852713178294573,cloud
+Railway,Learners that Use AI,0.010465116279069767,cloud
+Datadog,Learners that Use AI,0.00813953488372093,cloud
+Prometheus,Learners that Use AI,0.00813953488372093,cloud
+Splunk,Learners that Use AI,0.006589147286821705,cloud
+New Relic,Learners that Use AI,0.0050387596899224806,cloud
