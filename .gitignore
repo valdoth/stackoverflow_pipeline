@@ -12,8 +12,12 @@ venv/
 
 # Data CSV files
 data/*.csv
-outpouts/*.csv
+outputs/*.csv
 
 # Airflow
 .airflow_home/
 logs/
+airflow.cfg
+airflow.db
+airflow-webserver.pid
+webserver_config.py
